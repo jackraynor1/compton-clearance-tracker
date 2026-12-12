@@ -3,29 +3,32 @@
     "city": "Compton",
     "state": "CA",
     "year": 2026,
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-12",
     "coverageComplete": false,
     "scopeNote": "Partial inventory: six reviewed victim records for incorporated Compton incidents in 2026. Nine unresolved lead groups (possibly eight after duplicate review) remain outside the cohort, plus three station-only rows. Arrest reports describe dated evidence, not official clearance or guilt.",
     "updateLogStartDate": "2026-12-11",
     "coverage": {
       "periodStart": "2026-01-01",
-      "periodEnd": "2026-12-11",
-      "researchCutoff": "2026-12-11",
+      "periodEnd": "2026-12-12",
+      "researchCutoff": "2026-12-12",
       "lastCompletedPass": null,
       "candidates": 9,
-      "assessment": "Incomplete inventory; six reviewed victims. Unresolved leads are not confirmed additional victims. One possible duplicate remains; the nine lead groups may represent eight. No citywide percentage is supported.",
+      "assessment": "December 12 bounded review completed: six published victims rechecked, November 8–December 12 discovery searched, and five priority candidate groups reviewed. No new victim admission or arrest/court development verified. Inventory remains incomplete; held leads are not confirmed additional victims. No citywide percentage is published.",
       "sourceSearches": [
         "Monthly web discovery January–December 11; targeted LASD, city, media and victim-name searches. Full LASD release archive and nonshooting coverage remain incomplete.",
         "LASD YTD CSV downloaded December 11: 106,292 rows; report dates January 1–November 7. Contains older incident dates and criminal/noncriminal categories. Does not cover the full research window.",
         "Full DA July 17 release, county September 15 motion, KNX July 16 and FOX/CNS November 4 reporting reviewed. Direct current court docket and full ME records unavailable in this pass.",
-        "County Public Works legal polygon queried and applied to rounded LASD locations; date/block matching supports new admissions."
+        "County Public Works legal polygon queried and applied to rounded LASD locations; date/block matching supports new admissions.",
+        "December 12: six victim-name and LASD/news status rounds, original status sources re-read; current court docket not retrieved. Next manual status review target: December 26, 2026. This is a research target, not automatic monitoring.",
+        "December 12: November 8–December 12 LASD/city/ME/media discovery; November 14 death investigation remains unclassified. Five priority candidate groups received bounded date/block/name/URN searches. No additional admission supported.",
+        "Official LASD Power BI dashboard directly reviewed December 12: Homicide, year 2026, City COMPTON, Station/Division All. Selected January 1–October 31; 11 victims. Dashboard refreshed December 7. Definitions explicitly count homicide by victim."
       ],
       "gaps": [
-        "November 8–December 11 official incident data gap; earlier missing identities, nonshooting deaths and later reclassifications remain unresolved.",
+        "November 8–December 12 official incident-file gap remains despite web discovery; earlier missing identities, nonshooting deaths and later reclassifications remain unresolved.",
         "Laurel CSV records July 5 while DA/county sources explicitly date the two killings July 4. Single URN is not assigned to either victim.",
         "Medical Examiner direct records, current court status and remaining lead geography/classifications require review."
       ],
-      "checkpointNote": "No comparable official checkpoint accepted. Indexed September city 9 / station 12 figures and November council city 12 reporting remain retrieval leads; no denominator reconciliation completed.",
+      "checkpointNote": "LASD reports 11 homicide victims for City COMPTON, January 1–October 31, 2026, in its dashboard refreshed December 7. The tracker documents six victims in that incident window. The five-record difference is an unreconciled inventory gap, not five identified missing people or an arrest denominator.",
       "geographyNote": "County legal city polygon supports reviewed LASD rounded incident points inside Compton; public block/intersection locations only. Stanford Avenue CSV point plots outside, but media/CSV block conflict remains unresolved. Postal Compton does not establish inclusion. Rounded points do not prove an exact incident site."
     }
   },
@@ -194,8 +197,8 @@
       "sourceTitle": "LASD Investigates Fatal Shooting in Compton",
       "sourceDate": "2026-02-06",
       "sourceAccessDate": "2026-12-11",
-      "lastVerifiedDate": "2026-12-11",
-      "arrestLastVerifiedDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-12",
+      "arrestLastVerifiedDate": "2026-12-12",
       "arrestEvidenceState": "no_report_located"
     },
     {
@@ -230,8 +233,8 @@
       "sourceTitle": "Man Charged With Murder of Nursing Student in Deadly Shooting at Compton Fourth of July Celebration",
       "sourceDate": "2026-07-17",
       "sourceAccessDate": "2026-12-11",
-      "lastVerifiedDate": "2026-12-11",
-      "arrestLastVerifiedDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-12",
+      "arrestLastVerifiedDate": "2026-12-12",
       "arrestEvidenceState": "report_located"
     },
     {
@@ -266,8 +269,8 @@
       "sourceTitle": "Establish the Reward Offer in the Murder of Eric Washington",
       "sourceDate": "2026-09-15",
       "sourceAccessDate": "2026-12-11",
-      "lastVerifiedDate": "2026-12-11",
-      "arrestLastVerifiedDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-12",
+      "arrestLastVerifiedDate": "2026-12-12",
       "arrestEvidenceState": "authority_no_arrest"
     },
     {
@@ -302,8 +305,8 @@
       "sourceTitle": "Man Pleads Not Guilty in Deadly 4th of July Compton Shooting",
       "sourceDate": "2026-07-17",
       "sourceAccessDate": "2026-12-11",
-      "lastVerifiedDate": "2026-12-11",
-      "arrestLastVerifiedDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-12",
+      "arrestLastVerifiedDate": "2026-12-12",
       "arrestEvidenceState": "no_report_located"
     },
     {
@@ -338,8 +341,8 @@
       "sourceTitle": "Authorities ID Man Compton Shooting Victim",
       "sourceDate": "2026-10-19",
       "sourceAccessDate": "2026-12-11",
-      "lastVerifiedDate": "2026-12-11",
-      "arrestLastVerifiedDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-12",
+      "arrestLastVerifiedDate": "2026-12-12",
       "arrestEvidenceState": "no_report_located"
     },
     {
@@ -374,12 +377,22 @@
       "sourceTitle": "Medical Examiner IDs Man 21 Shot Dead in Compton",
       "sourceDate": "2026-11-02",
       "sourceAccessDate": "2026-12-11",
-      "lastVerifiedDate": "2026-12-11",
-      "arrestLastVerifiedDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-12",
+      "arrestLastVerifiedDate": "2026-12-12",
       "arrestEvidenceState": "no_report_located"
     }
   ],
-  "countReports": [],
+  "countReports": [
+    {
+      "reportedTotal": "11",
+      "periodEnd": "2026-10-31",
+      "unit": "victims",
+      "publisher": "Los Angeles County Sheriff's Department",
+      "url": "https://lasd.org/transparency/crime-stats-dashboard/",
+      "discrepancy": "LASD City COMPTON filter, January 1–October 31; dashboard refreshed December 7 and reviewed December 12. LASD defines homicide counts by victim. Six tracker victims fall in the same incident window; the five-record gap is unreconciled. Reporting/classification revisions may affect comparability. This total is not a clearance-rate denominator.",
+      "trackerVictimCount": 6
+    }
+  ],
   "updateLog": [
     {
       "eventId": "CPT-2026-E0001",

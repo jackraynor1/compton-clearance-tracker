@@ -12,7 +12,7 @@ const COLORS = {
 
 const STATUS_LABELS = {
   yes: "Arrest reported",
-  no: "No arrest at source date",
+  no: "No arrest report located",
   unknown: "No arrest report located",
 };
 
@@ -63,7 +63,7 @@ function safeUrl(value) {
 }
 
 function statusClass(status) {
-  return status === "yes" || status === "no" ? status : "unknown";
+  return status === "yes" ? "yes" : "unknown";
 }
 
 function statusLabel(status) {
@@ -96,7 +96,7 @@ function arrestDetail(victim) {
     : sourceLabel
       ? escapeHtml(sourceLabel)
       : "";
-  return [escapeHtml(dateLine), sourceLine, victim.arrestSourceDate ? `Source dated ${escapeHtml(victim.arrestSourceDate)}` : "", victim.lastVerifiedDate ? `Evidence reviewed ${escapeHtml(victim.lastVerifiedDate)}; later developments may be missing` : "Status not recently checked"].filter(Boolean).join(" · ");
+  return [escapeHtml(dateLine), sourceLine, victim.arrestSourceDate ? `Source dated ${escapeHtml(victim.arrestSourceDate)}` : "", victim.lastVerifiedDate ? `Checked ${escapeHtml(victim.lastVerifiedDate)}: victim-name searches, LASD releases and local news; later developments may be missing. Next manual review target: Dec 26, 2026` : "Status not recently checked"].filter(Boolean).join(" · ");
 }
 
 function setText(id, value) {
@@ -199,8 +199,7 @@ function renderCumulativeChart(data) {
 function renderStatusChart(data) {
   const values = [
     { key: "yes", value: data.statusCounts.yes || 0 },
-    { key: "no", value: data.statusCounts.no || 0 },
-    { key: "unknown", value: data.statusCounts.unknown || 0 },
+    { key: "unknown", value: (data.statusCounts.no || 0) + (data.statusCounts.unknown || 0) },
   ];
   const total = values.reduce((sum, d) => sum + d.value, 0);
   const width = 360;
@@ -248,9 +247,9 @@ function renderMonthlyChart(data) {
     .map((row, i) => {
       const bx = pad.left + i * (barW + gap);
       let currentY = height - pad.bottom;
-      const pieces = ["yes", "no", "unknown"]
+      const pieces = ["yes", "unknown"]
         .map((key) => {
-          const h = ((row[key] || 0) / max) * (height - pad.top - pad.bottom);
+          const h = ((key === "unknown" ? (row.no || 0) + (row.unknown || 0) : (row[key] || 0)) / max) * (height - pad.top - pad.bottom);
           currentY -= h;
           return `<rect x="${bx}" y="${currentY}" width="${barW}" height="${h}" fill="${COLORS[key]}" />`;
         })
@@ -296,7 +295,7 @@ function renderVictims(data, filter = "") {
         <td><div class="name">${escapeHtml(victim.name)}</div><div class="subtext">${escapeHtml([victim.age, victim.gender].filter(Boolean).join(", "))}</div>${race}</td>
         <td class="location-cell">${escapeHtml(victim.location)}<div class="subtext">${escapeHtml(victim.neighborhood || victim.method || "")}</div></td>
         <td>${escapeHtml(victim.caseNumber || "unknown")}</td>
-        <td><span class="pill ${statusClass(victim.arrestMade)}">${statusLabel(victim.arrestMade)}</span><div class="microtext">${victim.arrestSourceDate ? `Source: ${escapeHtml(fmtDate(victim.arrestSourceDate))}` : `Checked: ${escapeHtml(fmtDate(victim.lastVerifiedDate))}`}</div><details class="case-details"><summary>Source &amp; verification</summary><div class="microtext">${arrestDetail(victim)}</div></details></td>
+        <td><span class="pill ${statusClass(victim.arrestMade)}">${statusLabel(victim.arrestMade)}</span><div class="microtext">${`Checked: ${escapeHtml(fmtDate(victim.lastVerifiedDate))}`}</div><details class="case-details"><summary>Source &amp; verification</summary><div class="microtext">${arrestDetail(victim)}</div></details></td>
         <td>${escapeHtml(victim.publicChargeSummary || "Status pending")}${safeUrl(victim.chargeSourceUrl) ? `<div class="microtext"><a href="${escapeHtml(safeUrl(victim.chargeSourceUrl))}">Charge source · ${escapeHtml(victim.chargeSourceDate)}</a></div>` : ""}<details class="case-details"><summary>Clearance &amp; outcome</summary><div class="microtext">${escapeHtml(`Official clearance: ${victim.clearanceStatus}. Court outcome: ${victim.courtOutcome}.`)}</div></details></td>
         <td>${escapeHtml(victim.circumstancesSummary || "Summary pending.")}<details class="case-details"><summary>Sources &amp; case history</summary><p class="microtext"><a href="${escapeHtml(safeUrl(victim.sourceUrl))}">${escapeHtml(victim.sourceTitle)} · ${escapeHtml(victim.sourceDate)}</a></p>${(data.caseEvents || []).filter(e => e.victimId === victim.victimId).map(e => `<p class="microtext"><strong>${escapeHtml(e.eventDate || "Date not established")}</strong>: ${escapeHtml(e.summary)} <a href="${escapeHtml(safeUrl(e.sourceUrl))}">Event source (${escapeHtml(e.sourceDate)})</a></p>`).join("")}</details></td>
       </tr>`;

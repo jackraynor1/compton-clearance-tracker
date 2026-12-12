@@ -1,0 +1,552 @@
+{
+  "metadata": {
+    "city": "Compton",
+    "state": "CA",
+    "year": 2026,
+    "lastChecked": "2026-12-11",
+    "coverageComplete": false,
+    "scopeNote": "Partial inventory: six reviewed victim records for incorporated Compton incidents in 2026. Nine unresolved lead groups (possibly eight after duplicate review) remain outside the cohort, plus three station-only rows. Arrest reports describe dated evidence, not official clearance or guilt.",
+    "updateLogStartDate": "2026-12-11",
+    "coverage": {
+      "periodStart": "2026-01-01",
+      "periodEnd": "2026-12-11",
+      "researchCutoff": "2026-12-11",
+      "lastCompletedPass": null,
+      "candidates": 9,
+      "assessment": "Incomplete inventory; six reviewed victims. Unresolved leads are not confirmed additional victims. One possible duplicate remains; the nine lead groups may represent eight. No citywide percentage is supported.",
+      "sourceSearches": [
+        "Monthly web discovery January–December 11; targeted LASD, city, media and victim-name searches. Full LASD release archive and nonshooting coverage remain incomplete.",
+        "LASD YTD CSV downloaded December 11: 106,292 rows; report dates January 1–November 7. Contains older incident dates and criminal/noncriminal categories. Does not cover the full research window.",
+        "Full DA July 17 release, county September 15 motion, KNX July 16 and FOX/CNS November 4 reporting reviewed. Direct current court docket and full ME records unavailable in this pass.",
+        "County Public Works legal polygon queried and applied to rounded LASD locations; date/block matching supports new admissions."
+      ],
+      "gaps": [
+        "November 8–December 11 official incident data gap; earlier missing identities, nonshooting deaths and later reclassifications remain unresolved.",
+        "Laurel CSV records July 5 while DA/county sources explicitly date the two killings July 4. Single URN is not assigned to either victim.",
+        "Medical Examiner direct records, current court status and remaining lead geography/classifications require review."
+      ],
+      "checkpointNote": "No comparable official checkpoint accepted. Indexed September city 9 / station 12 figures and November council city 12 reporting remain retrieval leads; no denominator reconciliation completed.",
+      "geographyNote": "County legal city polygon supports reviewed LASD rounded incident points inside Compton; public block/intersection locations only. Stanford Avenue CSV point plots outside, but media/CSV block conflict remains unresolved. Postal Compton does not establish inclusion. Rounded points do not prove an exact incident site."
+    }
+  },
+  "summary": {
+    "victims": 6,
+    "incidents": 6,
+    "arrestReportedVictims": 1,
+    "chargeReportedVictims": 1,
+    "noPublicArrestVictims": 1,
+    "unknownArrestStatusVictims": 4,
+    "publicArrestRateVictimLevel": null
+  },
+  "statusCounts": {
+    "yes": 1,
+    "no": 1,
+    "unknown": 4
+  },
+  "byMonth": [
+    {
+      "month": "2026-01",
+      "total": 0,
+      "yes": 0,
+      "no": 0,
+      "unknown": 0
+    },
+    {
+      "month": "2026-02",
+      "total": 1,
+      "yes": 0,
+      "no": 0,
+      "unknown": 1
+    },
+    {
+      "month": "2026-03",
+      "total": 0,
+      "yes": 0,
+      "no": 0,
+      "unknown": 0
+    },
+    {
+      "month": "2026-04",
+      "total": 0,
+      "yes": 0,
+      "no": 0,
+      "unknown": 0
+    },
+    {
+      "month": "2026-05",
+      "total": 0,
+      "yes": 0,
+      "no": 0,
+      "unknown": 0
+    },
+    {
+      "month": "2026-06",
+      "total": 0,
+      "yes": 0,
+      "no": 0,
+      "unknown": 0
+    },
+    {
+      "month": "2026-07",
+      "total": 3,
+      "yes": 1,
+      "no": 1,
+      "unknown": 1
+    },
+    {
+      "month": "2026-08",
+      "total": 0,
+      "yes": 0,
+      "no": 0,
+      "unknown": 0
+    },
+    {
+      "month": "2026-09",
+      "total": 0,
+      "yes": 0,
+      "no": 0,
+      "unknown": 0
+    },
+    {
+      "month": "2026-10",
+      "total": 2,
+      "yes": 0,
+      "no": 0,
+      "unknown": 2
+    },
+    {
+      "month": "2026-11",
+      "total": 0,
+      "yes": 0,
+      "no": 0,
+      "unknown": 0
+    },
+    {
+      "month": "2026-12",
+      "total": 0,
+      "yes": 0,
+      "no": 0,
+      "unknown": 0
+    }
+  ],
+  "cumulative": [
+    {
+      "date": "2026-02-06",
+      "victims": 1,
+      "arrestReportedVictims": 0
+    },
+    {
+      "date": "2026-07-04",
+      "victims": 2,
+      "arrestReportedVictims": 1
+    },
+    {
+      "date": "2026-07-04",
+      "victims": 3,
+      "arrestReportedVictims": 1
+    },
+    {
+      "date": "2026-07-05",
+      "victims": 4,
+      "arrestReportedVictims": 1
+    },
+    {
+      "date": "2026-10-10",
+      "victims": 5,
+      "arrestReportedVictims": 1
+    },
+    {
+      "date": "2026-10-31",
+      "victims": 6,
+      "arrestReportedVictims": 1
+    }
+  ],
+  "victims": [
+    {
+      "victimId": "CPT-2026-0003-V01",
+      "incidentId": "CPT-2026-0003",
+      "name": "Matthews Currie",
+      "age": "39",
+      "gender": "",
+      "raceEthnicity": "",
+      "incidentDate": "2026-02-06",
+      "incidentTime": "",
+      "location": "200 block of North Bowen Avenue, Compton",
+      "neighborhood": "",
+      "method": "shooting",
+      "circumstancesSummary": "Fatally shot on North Bowen Avenue. Identification was reported from the county Medical Examiner. Later arrest and court developments have not been established.",
+      "caseNumber": "026-01414-2826",
+      "arrestMade": "unknown",
+      "arrestDate": "",
+      "arrestSourceId": "",
+      "arrestSourceUrl": "",
+      "arrestSourceTitle": "",
+      "arrestSourcePublisher": "",
+      "arrestSourceDate": "",
+      "chargesFiled": "unknown",
+      "publicChargeSummary": "Not established",
+      "chargeSourceUrl": "",
+      "chargeSourceDate": "",
+      "clearanceStatus": "unknown",
+      "courtOutcome": "unknown",
+      "confidence": "medium",
+      "sourceUrl": "https://mynewsla.com/crime/2026/02/06/lasd-investigates-fatal-shooting-in-compton-3/",
+      "sourceTitle": "LASD Investigates Fatal Shooting in Compton",
+      "sourceDate": "2026-02-06",
+      "sourceAccessDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11",
+      "arrestLastVerifiedDate": "2026-12-11",
+      "arrestEvidenceState": "no_report_located"
+    },
+    {
+      "victimId": "CPT-2026-0001-V01",
+      "incidentId": "CPT-2026-0001",
+      "name": "Meah Bordenave-Jenkins",
+      "age": "19",
+      "gender": "",
+      "raceEthnicity": "",
+      "incidentDate": "2026-07-04",
+      "incidentTime": "",
+      "location": "700 block of West Laurel Street, Compton",
+      "neighborhood": "",
+      "method": "shooting",
+      "circumstancesSummary": "Fatally shot on West Laurel Street on July 4. An arrest was reported July 16. The DA reported a first-degree murder charge and a July 17 not-guilty plea. Later court developments have not been verified.",
+      "caseNumber": "",
+      "arrestMade": "yes",
+      "arrestDate": "",
+      "arrestSourceId": "CPT-2026-S0004",
+      "arrestSourceUrl": "https://www.audacy.com/knxnews/news/local/1-suspect-arrested-another-sought-in-fourth-of-july-murders-in-compton",
+      "arrestSourceTitle": "1 suspect arrested, another sought in Fourth of July murders in Compton",
+      "arrestSourcePublisher": "KNX News / Audacy",
+      "arrestSourceDate": "2026-07-16",
+      "chargesFiled": "yes",
+      "publicChargeSummary": "Murder charge reported",
+      "chargeSourceUrl": "https://da.lacounty.gov/media/news/man-charged-murder-nursing-student-deadly-shooting-compton-fourth-july-celebration",
+      "chargeSourceDate": "2026-07-17",
+      "clearanceStatus": "unknown",
+      "courtOutcome": "unknown",
+      "confidence": "high",
+      "sourceUrl": "https://da.lacounty.gov/media/news/man-charged-murder-nursing-student-deadly-shooting-compton-fourth-july-celebration",
+      "sourceTitle": "Man Charged With Murder of Nursing Student in Deadly Shooting at Compton Fourth of July Celebration",
+      "sourceDate": "2026-07-17",
+      "sourceAccessDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11",
+      "arrestLastVerifiedDate": "2026-12-11",
+      "arrestEvidenceState": "report_located"
+    },
+    {
+      "victimId": "CPT-2026-0002-V01",
+      "incidentId": "CPT-2026-0002",
+      "name": "Eric Washington",
+      "age": "37",
+      "gender": "",
+      "raceEthnicity": "",
+      "incidentDate": "2026-07-04",
+      "incidentTime": "",
+      "location": "700 block of West Laurel Street, Compton",
+      "neighborhood": "",
+      "method": "shooting",
+      "circumstancesSummary": "Fatally shot during a July 4 gathering on West Laurel Street in a separate incident. A September 15 county motion reported unidentified perpetrators at large. November 4 reporting described a continuing search and reward appeal; December status is unconfirmed.",
+      "caseNumber": "",
+      "arrestMade": "no",
+      "arrestDate": "",
+      "arrestSourceId": "CPT-2026-S0002",
+      "arrestSourceUrl": "https://file.lacounty.gov/SDSInter/bos/supdocs/221150.pdf",
+      "arrestSourceTitle": "Establish the Reward Offer in the Murder of Eric Washington",
+      "arrestSourcePublisher": "Los Angeles County Board of Supervisors",
+      "arrestSourceDate": "2026-09-15",
+      "chargesFiled": "unknown",
+      "publicChargeSummary": "Not established",
+      "chargeSourceUrl": "",
+      "chargeSourceDate": "",
+      "clearanceStatus": "unknown",
+      "courtOutcome": "unknown",
+      "confidence": "high",
+      "sourceUrl": "https://file.lacounty.gov/SDSInter/bos/supdocs/221150.pdf",
+      "sourceTitle": "Establish the Reward Offer in the Murder of Eric Washington",
+      "sourceDate": "2026-09-15",
+      "sourceAccessDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11",
+      "arrestLastVerifiedDate": "2026-12-11",
+      "arrestEvidenceState": "authority_no_arrest"
+    },
+    {
+      "victimId": "CPT-2026-0004-V01",
+      "incidentId": "CPT-2026-0004",
+      "name": "Thaddeus Clark",
+      "age": "",
+      "gender": "",
+      "raceEthnicity": "",
+      "incidentDate": "2026-07-05",
+      "incidentTime": "",
+      "location": "2100 block of North Grandee Avenue, Compton",
+      "neighborhood": "",
+      "method": "shooting",
+      "circumstancesSummary": "Fatally shot at a gathering on July 5. Reporting describes a separate incident from the two July 4 Laurel Street killings. Later case status is not established.",
+      "caseNumber": "026-07291-2812",
+      "arrestMade": "unknown",
+      "arrestDate": "",
+      "arrestSourceId": "",
+      "arrestSourceUrl": "",
+      "arrestSourceTitle": "",
+      "arrestSourcePublisher": "",
+      "arrestSourceDate": "",
+      "chargesFiled": "unknown",
+      "publicChargeSummary": "Not established",
+      "chargeSourceUrl": "",
+      "chargeSourceDate": "",
+      "clearanceStatus": "unknown",
+      "courtOutcome": "unknown",
+      "confidence": "medium",
+      "sourceUrl": "https://mynewsla.com/crime/2026/07/17/man-pleads-not-guilty-in-deadly-4th-of-july-compton-shooting/",
+      "sourceTitle": "Man Pleads Not Guilty in Deadly 4th of July Compton Shooting",
+      "sourceDate": "2026-07-17",
+      "sourceAccessDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11",
+      "arrestLastVerifiedDate": "2026-12-11",
+      "arrestEvidenceState": "no_report_located"
+    },
+    {
+      "victimId": "CPT-2026-0005-V01",
+      "incidentId": "CPT-2026-0005",
+      "name": "Tyjionne Walker",
+      "age": "29",
+      "gender": "",
+      "raceEthnicity": "",
+      "incidentDate": "2026-10-10",
+      "incidentTime": "",
+      "location": "1600 block of East McMillan Street, Compton",
+      "neighborhood": "",
+      "method": "shooting",
+      "circumstancesSummary": "Fatally shot on McMillan Street on October 10; he died at a hospital. His identification was reported October 19 from the county Medical Examiner. Later arrest and court developments have not been established.",
+      "caseNumber": "026-11165-2825",
+      "arrestMade": "unknown",
+      "arrestDate": "",
+      "arrestSourceId": "",
+      "arrestSourceUrl": "",
+      "arrestSourceTitle": "",
+      "arrestSourcePublisher": "",
+      "arrestSourceDate": "",
+      "chargesFiled": "unknown",
+      "publicChargeSummary": "Not established",
+      "chargeSourceUrl": "",
+      "chargeSourceDate": "",
+      "clearanceStatus": "unknown",
+      "courtOutcome": "unknown",
+      "confidence": "medium",
+      "sourceUrl": "https://mynewsla.com/crime/2026/10/19/man-fatally-shot-in-compton-idd-2/",
+      "sourceTitle": "Authorities ID Man Compton Shooting Victim",
+      "sourceDate": "2026-10-19",
+      "sourceAccessDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11",
+      "arrestLastVerifiedDate": "2026-12-11",
+      "arrestEvidenceState": "no_report_located"
+    },
+    {
+      "victimId": "CPT-2026-0006-V01",
+      "incidentId": "CPT-2026-0006",
+      "name": "Joshua Arenas",
+      "age": "21",
+      "gender": "",
+      "raceEthnicity": "",
+      "incidentDate": "2026-10-31",
+      "incidentTime": "",
+      "location": "Atlantic Avenue and Sportsman Drive bridge, Compton",
+      "neighborhood": "",
+      "method": "shooting",
+      "circumstancesSummary": "Fatally shot at the Atlantic Avenue and Sportsman Drive bridge. His identification was reported November 2 from county authorities. Later case status is not established.",
+      "caseNumber": "026-11881-2847",
+      "arrestMade": "unknown",
+      "arrestDate": "",
+      "arrestSourceId": "",
+      "arrestSourceUrl": "",
+      "arrestSourceTitle": "",
+      "arrestSourcePublisher": "",
+      "arrestSourceDate": "",
+      "chargesFiled": "unknown",
+      "publicChargeSummary": "Not established",
+      "chargeSourceUrl": "",
+      "chargeSourceDate": "",
+      "clearanceStatus": "unknown",
+      "courtOutcome": "unknown",
+      "confidence": "medium",
+      "sourceUrl": "https://mynewsla.com/crime/2026/11/02/medical-examiner-ids-man-21-shot-dead-in-compton/",
+      "sourceTitle": "Medical Examiner IDs Man 21 Shot Dead in Compton",
+      "sourceDate": "2026-11-02",
+      "sourceAccessDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11",
+      "arrestLastVerifiedDate": "2026-12-11",
+      "arrestEvidenceState": "no_report_located"
+    }
+  ],
+  "countReports": [],
+  "updateLog": [
+    {
+      "eventId": "CPT-2026-E0001",
+      "label": "Initial source backfill",
+      "victimName": "Meah Bordenave-Jenkins",
+      "incidentDate": "2026-07-04",
+      "location": "700 block of West Laurel Street, Compton",
+      "dateFound": "2026-12-11",
+      "source": {
+        "url": "https://www.comptoncity.org/Home/Components/News/News/156/16",
+        "title": "Sheriff's Department Provides Update on Fourth of July Homicide Investigations",
+        "publisher": "City of Compton / LASD"
+      }
+    },
+    {
+      "eventId": "CPT-2026-E0002",
+      "label": "Initial source backfill",
+      "victimName": "Eric Washington",
+      "incidentDate": "2026-07-04",
+      "location": "700 block of West Laurel Street, Compton",
+      "dateFound": "2026-12-11",
+      "source": {
+        "url": "https://file.lacounty.gov/SDSInter/bos/supdocs/221150.pdf",
+        "title": "Establish the Reward Offer in the Murder of Eric Washington",
+        "publisher": "Los Angeles County Board of Supervisors"
+      }
+    },
+    {
+      "eventId": "CPT-2026-E0003",
+      "label": "Reviewed victim record added",
+      "victimName": "Matthews Currie",
+      "incidentDate": "2026-02-06",
+      "location": "200 block of North Bowen Avenue, Compton",
+      "dateFound": "2026-12-11",
+      "source": {
+        "url": "https://mynewsla.com/crime/2026/02/06/lasd-investigates-fatal-shooting-in-compton-3/",
+        "title": "LASD Investigates Fatal Shooting in Compton",
+        "publisher": "MyNewsLA / CalNews"
+      }
+    },
+    {
+      "eventId": "CPT-2026-E0004",
+      "label": "Reviewed victim record added",
+      "victimName": "Thaddeus Clark",
+      "incidentDate": "2026-07-05",
+      "location": "2100 block of North Grandee Avenue, Compton",
+      "dateFound": "2026-12-11",
+      "source": {
+        "url": "https://mynewsla.com/crime/2026/07/17/man-pleads-not-guilty-in-deadly-4th-of-july-compton-shooting/",
+        "title": "Man Pleads Not Guilty in Deadly 4th of July Compton Shooting",
+        "publisher": "MyNewsLA / CalNews"
+      }
+    },
+    {
+      "eventId": "CPT-2026-E0005",
+      "label": "Reviewed victim record added",
+      "victimName": "Tyjionne Walker",
+      "incidentDate": "2026-10-10",
+      "location": "1600 block of East McMillan Street, Compton",
+      "dateFound": "2026-12-11",
+      "source": {
+        "url": "https://mynewsla.com/crime/2026/10/10/man-fatally-wounded-in-compton/",
+        "title": "Fatal Shooting in Compton",
+        "publisher": "MyNewsLA / CalNews"
+      }
+    },
+    {
+      "eventId": "CPT-2026-E0006",
+      "label": "Reviewed victim record added",
+      "victimName": "Joshua Arenas",
+      "incidentDate": "2026-10-31",
+      "location": "Atlantic Avenue and Sportsman Drive bridge, Compton",
+      "dateFound": "2026-12-11",
+      "source": {
+        "url": "https://mynewsla.com/crime/2026/11/02/medical-examiner-ids-man-21-shot-dead-in-compton/",
+        "title": "Medical Examiner IDs Man 21 Shot Dead in Compton",
+        "publisher": "MyNewsLA / CalNews"
+      }
+    },
+    {
+      "eventId": "CPT-2026-E0007",
+      "label": "Historical DA charge and plea verified",
+      "victimName": "Meah Bordenave-Jenkins",
+      "incidentDate": "2026-07-04",
+      "location": "700 block of West Laurel Street, Compton",
+      "dateFound": "2026-12-11",
+      "source": {
+        "url": "https://da.lacounty.gov/media/news/man-charged-murder-nursing-student-deadly-shooting-compton-fourth-july-celebration",
+        "title": "Man Charged With Murder of Nursing Student in Deadly Shooting at Compton Fourth of July Celebration",
+        "publisher": "Los Angeles County District Attorney"
+      }
+    },
+    {
+      "eventId": "CPT-2026-E0008",
+      "label": "November search appeal documented",
+      "victimName": "Eric Washington",
+      "incidentDate": "2026-07-04",
+      "location": "700 block of West Laurel Street, Compton",
+      "dateFound": "2026-12-11",
+      "source": {
+        "url": "https://www.foxla.com/news/reward-offered-in-compton-killing-of-activist-eric-washington",
+        "title": "Reward offered in Compton killing of Eric Washington",
+        "publisher": "FOX 11 / City News Service"
+      }
+    },
+    {
+      "eventId": "CPT-2026-E0009",
+      "label": "Victim identity verified from follow-up reporting",
+      "victimName": "Tyjionne Walker",
+      "incidentDate": "2026-10-10",
+      "location": "1600 block of East McMillan Street, Compton",
+      "dateFound": "2026-12-11",
+      "source": {
+        "url": "https://mynewsla.com/crime/2026/10/19/man-fatally-shot-in-compton-idd-2/",
+        "title": "Authorities ID Man Compton Shooting Victim",
+        "publisher": "MyNewsLA / CalNews"
+      }
+    }
+  ],
+  "caseEvents": [
+    {
+      "eventId": "CPT-2026-CE0001",
+      "victimId": "CPT-2026-0001-V01",
+      "incidentId": "CPT-2026-0001",
+      "eventType": "arrest",
+      "eventDate": "",
+      "summary": "Homicide arrest announced July 16; exact arrest date not established.",
+      "sourceId": "CPT-2026-S0004",
+      "sourceUrl": "https://www.audacy.com/knxnews/news/local/1-suspect-arrested-another-sought-in-fourth-of-july-murders-in-compton",
+      "sourceTitle": "1 suspect arrested, another sought in Fourth of July murders in Compton",
+      "sourceDate": "2026-07-16"
+    },
+    {
+      "eventId": "CPT-2026-CE0002",
+      "victimId": "CPT-2026-0001-V01",
+      "incidentId": "CPT-2026-0001",
+      "eventType": "charge",
+      "eventDate": "2026-07-15",
+      "summary": "DA reports murder case filed for warrant; case 26CMCF01076.",
+      "sourceId": "CPT-2026-S0003",
+      "sourceUrl": "https://da.lacounty.gov/media/news/man-charged-murder-nursing-student-deadly-shooting-compton-fourth-july-celebration",
+      "sourceTitle": "Man Charged With Murder of Nursing Student in Deadly Shooting at Compton Fourth of July Celebration",
+      "sourceDate": "2026-07-17"
+    },
+    {
+      "eventId": "CPT-2026-CE0003",
+      "victimId": "CPT-2026-0001-V01",
+      "incidentId": "CPT-2026-0001",
+      "eventType": "plea",
+      "eventDate": "2026-07-17",
+      "summary": "DA reports not-guilty plea at arraignment. No later disposition verified.",
+      "sourceId": "CPT-2026-S0003",
+      "sourceUrl": "https://da.lacounty.gov/media/news/man-charged-murder-nursing-student-deadly-shooting-compton-fourth-july-celebration",
+      "sourceTitle": "Man Charged With Murder of Nursing Student in Deadly Shooting at Compton Fourth of July Celebration",
+      "sourceDate": "2026-07-17"
+    },
+    {
+      "eventId": "CPT-2026-CE0004",
+      "victimId": "CPT-2026-0002-V01",
+      "incidentId": "CPT-2026-0002",
+      "eventType": "reward",
+      "eventDate": "2026-11-04",
+      "summary": "Reporting describes continued search and combined reward appeal. Does not establish December case status.",
+      "sourceId": "CPT-2026-S0005",
+      "sourceUrl": "https://www.foxla.com/news/reward-offered-in-compton-killing-of-activist-eric-washington",
+      "sourceTitle": "Reward offered in Compton killing of Eric Washington",
+      "sourceDate": "2026-11-04"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Public 2026 Compton homicide clearance tracker showing victim-level homicide counts, reported arrests, unresolved cases, and source-backed update logs."
+    />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Independent Compton Tracker" />
+    <meta property="og:title" content="Compton Homicide Clearance Tracker" />
+    <meta
+      property="og:description"
+      content="Public 2026 tracker for Compton homicide victims, reported arrests, unresolved cases, and source-backed updates."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Compton Homicide Clearance Tracker" />
+    <meta
+      name="twitter:description"
+      content="Public 2026 tracker for Compton homicide victims, reported arrests, unresolved cases, and source-backed updates."
+    />
+    <title>Compton Homicide Clearance Tracker | 2026 Documented Case Developments</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body><a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <div>
+          <p class="eyebrow">Compton, California · 2026</p>
+          <h1>Documenting Compton homicide investigations</h1>
+          <p class="lede">
+            A public tracker of homicide victims, reported arrests, and unresolved cases. Built from public reporting and official records. City of Compton cases only; county station totals require separate reconciliation.
+          </p>
+          <nav class="site-nav" aria-label="Site navigation"><a href="index.html">Dashboard</a><a href="updates.html">Update log</a><a href="methodology.html">Methodology</a><a href="data/compton-2026.json">Download data</a></nav>
+        </div>
+        <div class="status-box" aria-label="Coverage assessment">
+          <span class="status-label">Citywide percentage withheld</span>
+          <strong id="heroRate">--</strong>
+          <span id="heroBasis">Victim-level proxy</span>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="metrics" aria-label="Summary metrics">
+        <div class="metric">
+          <span>Total victims tracked</span>
+          <strong id="metricVictims">--</strong>
+        </div>
+        <div class="metric">
+          <span>Incidents tracked</span>
+          <strong id="metricIncidents">--</strong>
+        </div>
+        <div class="metric">
+          <span>Arrest reported</span>
+          <strong id="metricArrests">--</strong>
+        </div>
+        <div class="metric">
+          <span>Victims with charges reported</span>
+          <strong id="metricCharges">--</strong>
+        </div>
+        <div class="metric">
+          <span>No documented arrest in tracker</span>
+          <strong id="metricUnresolved">--</strong>
+        </div>
+      </section>
+
+      <section class="mission" aria-label="Coverage notice"><h2>Backfill in progress</h2><p>This edition contains six reviewed victim records while further candidates are reviewed. It is not a complete count of Compton homicides in 2026. A citywide arrest rate is withheld until the victim roster and geography have been reconciled.</p><p>Arrests, charges, official clearance, and court outcomes are separate measures. An arrest is not a finding of guilt. Each status reflects the cited source date; a research check is not confirmation that a case is unchanged.</p></section>
+      <section class="mission" aria-labelledby="coverageHeading"><h2 id="coverageHeading">Coverage and evidence limits</h2><div id="coverageDetails"><p>Coverage details loading. Inventory remains incomplete.</p></div></section>
+      <section class="dashboard-grid" aria-label="Data visuals">
+        <article class="panel wide">
+          <div class="panel-heading">
+            <div>
+              <h2>Documented arrest reports by incident date</h2>
+              <p>Cumulative tracked victims by incident date, classified by historical source reports; later developments may be missing. This does not show when arrests happened.</p>
+            </div>
+          </div>
+          <div id="cumulativeChart" class="chart"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Documented arrest reports</h2>
+              <p>Historical source reports, not confirmation of current custody or case status.</p>
+            </div>
+          </div>
+          <div id="statusChart" class="chart compact"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Records by incident month</h2>
+              <p>Retained records only. Missing months do not mean zero homicides.</p>
+            </div>
+          </div>
+          <div id="monthlyChart" class="chart compact"></div>
+        </article>
+      </section>
+
+      <section class="cases-section">
+        <div class="section-heading">
+          <div>
+            <h2>Victim-level tracker, 2026</h2>
+            <p>One row per victim. Victims in the same incident share an incident ID. Case numbers appear only when linked to that victim’s incident.</p>
+          </div>
+          <label class="filter">
+            <span>Filter</span>
+            <input id="caseFilter" type="search" placeholder="Name, location, case number, status" />
+          </label>
+        </div>
+        <p class="subtext">On small screens, scroll the table horizontally to read dated statuses and sources.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Victim records; scroll horizontally for all columns">
+          <table><caption>Retained 2026 victim records and dated source reports; incomplete city inventory</caption>
+            <colgroup>
+              <col class="col-date" />
+              <col class="col-victim" />
+              <col class="col-location" />
+              <col class="col-case" />
+              <col class="col-status" />
+              <col class="col-charge" />
+              <col class="col-summary" />
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Victim</th>
+                <th scope="col">Location</th>
+                <th scope="col">LASD case</th>
+                <th scope="col">Arrest status</th>
+                <th scope="col">Public charge</th>
+                <th scope="col">Summary</th>
+              </tr>
+            </thead>
+            <tbody id="victimRows" aria-live="polite"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="dashboard-grid bottom" aria-label="Reconciliation and methods">
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Count reconciliation</h2>
+            </div>
+          </div>
+          <div id="countReports" class="count-list"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Technical notes</h2>
+              <p>A few notes on what is included and how the arrest rate is counted.</p>
+            </div>
+          </div>
+          <div class="technical-note">
+            <h3>What is included</h3>
+            <p id="scopeNote"></p>
+          </div>
+          <ul class="rules">
+            <li>Traffic-collision deaths are excluded unless classified as murder or nonnegligent manslaughter.</li>
+            <li>Fatal police shootings are excluded from both the victim total and arrest-rate calculation.</li>
+            <li>Race and ethnicity are shown only when a credible source reports them directly.</li>
+            <li>Police data helps check case numbers and dates, but it is not treated as a complete victim list.</li>
+            <li>Cases with no clear public arrest report are not counted as cleared.</li>
+            <li>An explicit homicide arrest is required to code an arrest; charging announcements alone do not establish an arrest.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="dashboard-grid bottom" aria-label="About this tracker"><article class="panel wide"><h2>About this tracker</h2><p>An independent Compton adaptation of the <a href="https://github.com/gabriellenz/oakland-clearance-tracker">Oakland reference project</a>. This edition is not an official LASD or City of Compton publication. No affiliation with the original project’s maintainer is implied.</p></article></section>
+    </main>
+
+    <footer><p>Research check: <span id="lastChecked">--</span>. Source dates appear with case records.</p><p><a href="methodology.html">Scope and sources</a> · <a href="https://github.com/gabriellenz/oakland-clearance-tracker">Original reference</a></p></footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

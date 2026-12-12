@@ -106,8 +106,9 @@ function setText(id, value) {
 
 function renderSummary(data) {
   const s = data.summary;
-  setText("heroRate", s.publicArrestRateVictimLevel == null ? "Pending" : `${s.publicArrestRateVictimLevel}%`);
-  setText("heroBasis", data.metadata.coverageComplete ? `${s.arrestReportedVictims} of ${s.victims} tracked victims` : "Incomplete citywide backfill");
+  setText("heroRate", s.arrestReportedVictims);
+  setText("heroBasis", `${s.arrestReportedVictims} of ${s.victims} tracked victims · ${data.metadata.coverageComplete ? "reviewed cohort" : "incomplete coverage"}`);
+  setText("coverageSummary", `${s.victims} reviewed victims through ${fmtDate(data.metadata.lastChecked)}. Citywide total and arrest percentage are not established.`);
   setText("metricVictims", s.victims);
   setText("metricIncidents", s.incidents);
   setText("metricArrests", s.arrestReportedVictims);
@@ -295,9 +296,9 @@ function renderVictims(data, filter = "") {
         <td><div class="name">${escapeHtml(victim.name)}</div><div class="subtext">${escapeHtml([victim.age, victim.gender].filter(Boolean).join(", "))}</div>${race}</td>
         <td class="location-cell">${escapeHtml(victim.location)}<div class="subtext">${escapeHtml(victim.neighborhood || victim.method || "")}</div></td>
         <td>${escapeHtml(victim.caseNumber || "unknown")}</td>
-        <td><span class="pill ${statusClass(victim.arrestMade)}">${statusLabel(victim.arrestMade)}</span><div class="microtext">${arrestDetail(victim)} · ${escapeHtml(victim.confidence)} confidence</div></td>
-        <td>${escapeHtml(victim.publicChargeSummary || "Status pending")}${safeUrl(victim.chargeSourceUrl) ? `<div class="subtext"><a href="${escapeHtml(safeUrl(victim.chargeSourceUrl))}">Charge source · ${escapeHtml(victim.chargeSourceDate)}</a></div>` : ""}<div class="subtext">${escapeHtml(`Official clearance: ${victim.clearanceStatus}. Court outcome: ${victim.courtOutcome}.`)}</div></td>
-        <td>${escapeHtml(victim.circumstancesSummary || "Summary pending.")}<div class="subtext"><a href="${escapeHtml(safeUrl(victim.sourceUrl))}">${escapeHtml(victim.sourceTitle)} · ${escapeHtml(victim.sourceDate)}</a></div>${(data.caseEvents || []).filter(e => e.victimId === victim.victimId).map(e => `<p class="microtext"><strong>${escapeHtml(e.eventDate || "Date not established")}</strong>: ${escapeHtml(e.summary)} <a href="${escapeHtml(safeUrl(e.sourceUrl))}">Event source (${escapeHtml(e.sourceDate)})</a></p>`).join("")}</td>
+        <td><span class="pill ${statusClass(victim.arrestMade)}">${statusLabel(victim.arrestMade)}</span><div class="microtext">${victim.arrestSourceDate ? `Source: ${escapeHtml(fmtDate(victim.arrestSourceDate))}` : `Checked: ${escapeHtml(fmtDate(victim.lastVerifiedDate))}`}</div><details class="case-details"><summary>Source &amp; verification</summary><div class="microtext">${arrestDetail(victim)}</div></details></td>
+        <td>${escapeHtml(victim.publicChargeSummary || "Status pending")}${safeUrl(victim.chargeSourceUrl) ? `<div class="microtext"><a href="${escapeHtml(safeUrl(victim.chargeSourceUrl))}">Charge source · ${escapeHtml(victim.chargeSourceDate)}</a></div>` : ""}<details class="case-details"><summary>Clearance &amp; outcome</summary><div class="microtext">${escapeHtml(`Official clearance: ${victim.clearanceStatus}. Court outcome: ${victim.courtOutcome}.`)}</div></details></td>
+        <td>${escapeHtml(victim.circumstancesSummary || "Summary pending.")}<details class="case-details"><summary>Sources &amp; case history</summary><p class="microtext"><a href="${escapeHtml(safeUrl(victim.sourceUrl))}">${escapeHtml(victim.sourceTitle)} · ${escapeHtml(victim.sourceDate)}</a></p>${(data.caseEvents || []).filter(e => e.victimId === victim.victimId).map(e => `<p class="microtext"><strong>${escapeHtml(e.eventDate || "Date not established")}</strong>: ${escapeHtml(e.summary)} <a href="${escapeHtml(safeUrl(e.sourceUrl))}">Event source (${escapeHtml(e.sourceDate)})</a></p>`).join("")}</details></td>
       </tr>`;
     })
     .join("") || `<tr><td colspan="7">No matching victim records.</td></tr>`;
